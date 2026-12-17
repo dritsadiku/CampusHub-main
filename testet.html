@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <title>CampusHub</title>
+    <!-- <style>
+    p {
+        color: red;
+    }
+</style> -->
+
+</head>
+
+<body>
+     <header>
+        <h1>CampusHub</h1>
+        <p>Discover events, clubs and activities on cmapus.</p>
+    </header>
+    <p><strong>Regjistrimi mbyllet të hënën.</strong></p>
+
+    <p>Ju lutem paraqituni <em>para ores 10:00.</em></p>
+
+    <p>Kategoria: <b>Workshop</b></p>
+
+    <p>Termi <i>frontend</i> i referohet pjeses se aplikacionit me te cilen ndervepron perdoruesi.</p>
+
+    <p>Hyrja ne event eshte <mark>falas per studentet</mark></p>
+
+    <p><small>Numri i vendeve eshte i kufizuar</small></p>
+
+    <p>Cmimi i meparshem: <del>10 $</del></p>
+
+    <p>Cmimi aktual: <ins>Hyrje falas</ins></p>
+
+    <p>Siperfaqja eshte 25m<sup>2</sup></p>
+
+    <p>Formula kimike e ujit H<sub>2</sub>O</p>
+    <hr>
+    <p>Fakulteti i inxhinierise kompjuterike
+        <br>
+        Ndertesa e pare
+        <br>
+        Prishtine
+    </p>
+
+    <form>
+        <label for="email">Adresa e email-it:</label>
+        <input type="email" id="email" name="email">
+
+        <!-- Tekst -->
+        <label for="name">Emri:</label>
+        <input type="text" id="name" name="name" required minLength="3" maxLEngth="50">
+
+        <!-- Email -->
+        <label for="email">Adresa e email-it:</label>
+        <input type="email" id="email" name="email" required>
+
+        <!-- Number -->
+        <label for="participants">Numri i pjesemarresve:</label>
+        <input type="number" id="participants" name="participants" min="1" max="10">
+
+        <!-- Date -->
+        <label for="event-date">Data e preferuar:</label>
+        <input type="date" id="event-date" name="event-date">
+
+        <!-- Numri i telefonit -->
+        <label for="phone">Numri i telefonit:</label>
+        <input type="text" id="phone" name="phone">
+
+        <!-- Fjalekalimi -->
+        <label for="password">Fjalekalimi:</label>
+        <input type="password" id="password" name="password">
+
+        <!-- Radio Buttons -->
+        <p>Statusi i studentit</p>
+
+        <input type="radio" id="current-student" name="student-status" value="current">
+        <label for="current-student">Student aktual</label>
+
+        <input type="radio" id="graduate" name="student-status" value="graduate">
+        <label for="graduate">Student aktual</label>
+
+        <!-- Checkboxes -->
+        <input type="checkbox" name="updates" id="updates" value="yes">
+        <label for="updates">Deshiroj te marr njoftime per ngjarjet e ardhshme.</label>
+
+
+        <!-- Textarea -->
+        <label for="message">Mesazhi:</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+
+        <!-- Select & Option -->
+        <label for="subject">Tema:</label>
+        <select id="subject" name="subject">
+            <option value="">Zgjidhni temen</option>
+            <option value="events">Eventet</option>
+            <option value="clubs">Klubet</option>
+            <option value="other">Tjeter</option>
+
+        </select>
+        <button type="submit">Dergo formen</button>
+    </form>
+</body>
+
+</html>
